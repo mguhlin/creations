@@ -6,7 +6,7 @@
     "description": "A curated portfolio of AI-powered tools, reference guides, coaching frameworks, and interactive resources built for educators, administrators, and knowledge workers.",
     "tallies": [
       {
-        "num": "162",
+        "num": "163",
         "label": "Projects"
       },
       {
@@ -4477,6 +4477,34 @@
         {
           "label": "Download Markdown ↓",
           "href": "securevcc/securevcc.md"
+        }
+      ]
+    },
+    {
+      "num": "215",
+      "id": "brain-stacking",
+      "section": "Interactive &amp; Classroom Tools",
+      "category": "Screen-Free Activity Generator",
+      "title": "Brain Stack Builder",
+      "subtitle": "Build a screen-free break with three activities from 84 offline ideas.",
+      "stat": "84",
+      "statLabel": "Offline Activities",
+      "description": "Choose your time, mood, and available supplies to generate three activities across reading, writing, puzzles, making, noticing, movement, and connection. Copy or print your stack and step away from the screen.",
+      "features": [
+        "Brain stacking",
+        "84 offline activities",
+        "Seven categories",
+        "15–60 minute sessions",
+        "Supply filters",
+        "Copy and print",
+        "No accounts",
+        "Works offline"
+      ],
+      "links": [
+        {
+          "label": "Build a brain stack →",
+          "href": "brain-stacking/",
+          "primary": true
         }
       ]
     }
