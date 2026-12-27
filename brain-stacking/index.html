@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Build a three-activity, screen-free brain stack from 84 practical, low-pressure ideas. No accounts, tracking, or external dependencies.">
+<title>Brain Stack Builder | 84 screen-free activities</title>
+<style>
+:root{--navy:#0A3476;--dark:#092854;--gold:#FCB040;--teal:#126D75;--ink:#182C40;--muted:#4c6074;--border:#d5e1ec;--pale:#f3f7fb;--white:#fff;--cream:#fff9ec;--shadow:0 12px 38px rgba(10,52,118,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}button,select,input{font:inherit}button{cursor:pointer}a{color:var(--navy)}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.skip{position:absolute;left:-9999px;top:12px;background:#fff;padding:10px;z-index:10}.skip:focus{left:12px}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #C87800;outline-offset:3px}
+header{background:var(--dark);color:white;position:relative;overflow:hidden}header:after{content:"";position:absolute;width:440px;height:440px;right:-190px;top:-180px;border:55px solid rgba(252,176,64,.10);border-radius:50%;pointer-events:none}.topline{padding:22px 0 12px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.brand{font-weight:850;letter-spacing:.075em;font-size:.85rem;text-transform:uppercase}.tiny{color:#cbdbee;font-size:.85rem}.hero{padding:35px 0 65px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.8fr);gap:40px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:800;color:#ffca71}h1,h2,h3,p{margin-top:0}h1{font-family:Georgia,serif;font-size:clamp(2.5rem,5.5vw,4.8rem);line-height:1.1;margin:12px 0 18px;letter-spacing:-.025em}header p{color:#e0eafa;max-width:620px;font-size:1.1rem}.hero-note{font-size:.85rem!important;color:#cbdbee!important}.illustration{display:grid;gap:12px;transform:rotate(-5deg);padding:12px;max-width:300px;margin:auto}.paper{border-radius:13px;border:1px solid rgba(255,255,255,.22);padding:17px 24px;font-weight:750;box-shadow:0 10px 18px rgba(0,0,0,.18);letter-spacing:.025em}.paper:nth-child(1){background:#f9fafb;color:var(--navy);margin-left:32px}.paper:nth-child(2){background:#d0e5e8;color:#064c59;margin-right:22px}.paper:nth-child(3){background:#ffdc99;color:#493416;margin-left:17px}.paper span{font-size:.74rem;display:block;font-weight:550;opacity:.76;text-transform:uppercase;letter-spacing:.08em}
+main{margin-top:-30px;position:relative}.builder{display:grid;grid-template-columns:minmax(275px,.8fr) minmax(0,1.2fr);gap:22px;align-items:start}.panel{background:white;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:clamp(22px,3vw,32px)}.section-kicker{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:850;color:var(--teal);margin:0 0 5px}h2{font-family:Georgia,serif;color:var(--navy);font-size:clamp(1.6rem,3vw,2.05rem);line-height:1.2;margin:0 0 12px}h3{color:var(--navy);font-size:1.1rem;margin:0 0 8px}.intro{color:var(--muted);margin-bottom:22px}.field{display:block;margin:19px 0}.field label{display:block;font-weight:730;margin-bottom:7px}.field select,.search-controls select,.search-controls input{border:1px solid #a8bbce;background:#fff;color:var(--ink);border-radius:10px;width:100%;padding:11px 13px;min-height:48px}.helper{color:var(--muted);font-size:.87rem;margin:6px 0 0}button.primary{color:#142536;background:var(--gold);border:2px solid #e29c1d;font-weight:850;border-radius:11px;padding:12px 21px;min-height:48px;width:100%}button.primary:hover{background:#ffd07a}button.secondary{color:var(--navy);background:white;border:1px solid #8daacc;border-radius:10px;font-weight:650;padding:9px 14px;min-height:43px}button.secondary:hover{background:#e8f2fd}.button-row{display:flex;gap:9px;flex-wrap:wrap}.button-row button{flex:1 1 auto}.privacy{border-top:1px solid var(--border);padding-top:15px;margin:22px 0 0;font-size:.84rem;color:var(--muted)}.privacy strong{color:var(--ink)}
+.result-head{display:flex;justify-content:space-between;align-items:start;gap:20px;flex-wrap:wrap}.total{display:inline-block;background:#e7f2f3;color:#065760;font-weight:850;padding:5px 11px;border-radius:999px;font-size:.8rem;white-space:nowrap}.stack-steps{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:12px}.stack-steps li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;background:#f7fafc;border:1px solid var(--border);border-radius:13px;padding:16px}.step-num{border-radius:12px;background:var(--navy);color:#fff;font-weight:850;display:grid;place-items:center;height:42px}.step-meta{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:850;color:#28717b;margin-bottom:5px}.stack-steps h3{margin:0 0 5px;font-size:1.1rem}.stack-steps p{margin:0 0 6px;color:#33475c}.materials{font-size:.85rem;color:#4b5e70}.finish{font-size:.89rem;border-radius:11px;padding:12px 15px;background:var(--cream);border:1px solid #f4dbac;color:#5b441d;margin:0 0 16px}.status{min-height:1.2em;color:var(--teal);font-weight:650;font-size:.88rem;margin-top:8px}
+.what{padding:28px 0 6px}.what-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.micro{padding:21px;border:1px solid var(--border);background:white;border-radius:13px}.micro strong{display:block;color:var(--navy);margin-bottom:6px}.micro p{margin:0;color:var(--muted);font-size:.93rem}.library{margin:28px 0 60px}.library-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}.library-toggle{margin-bottom:13px}.library-content{padding-top:20px}.search-controls{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-bottom:10px}.library-count{font-size:.89rem;color:var(--muted);margin:5px 0 16px}.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.activity{background:#fbfdff;border:1px solid var(--border);border-radius:12px;padding:17px;min-width:0}.activity .tag{display:inline-block;font-size:.75rem;color:var(--teal);font-weight:800;letter-spacing:.03em;margin-bottom:7px}.activity h3{font-size:1.02rem}.activity p{color:#405467;font-size:.9rem;line-height:1.5}.activity .materials{margin:0}.empty{color:var(--muted);font-style:italic}.sources{padding:0 0 40px;font-size:.86rem;color:var(--muted)}.sources a{white-space:normal}footer{background:#e8eff7;border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;padding:22px 0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.illustration{display:none}.builder{grid-template-columns:1fr}.card-grid{grid-template-columns:repeat(2,1fr)}.what-grid{grid-template-columns:1fr}}@media(max-width:570px){.wrap{width:min(100% - 24px,1120px)}.panel{padding:20px;border-radius:14px}.search-controls,.card-grid{grid-template-columns:1fr}.topline{padding-top:17px}.hero{padding:20px 0 48px}.button-row{display:grid;grid-template-columns:1fr 1fr}.button-row button{width:100%;font-size:.91rem}.button-row button:last-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:black;font-size:12pt}header,.controls,.what,.library,.sources,footer,.privacy,.status,.no-print,.builder>.panel:first-child{display:none!important}main{margin:0}.builder{display:block}.wrap{width:100%}.panel{border:0;box-shadow:none;padding:0}.stack-steps{gap:15px}.stack-steps li{break-inside:avoid;border:1px solid #888;background:white}.stack-steps h3{color:black}.result-head h2{color:black}.finish{background:white;border:1px solid #999}.total{background:white;border:1px solid #999;color:black}@page{size:letter;margin:0.65in}}
+</style>
+</head>
+<body>
+<a class="skip" href="#builder">Skip to activity generator</a>
+<header><div class="wrap">
+ <div class="topline"><div class="brand">Brain Stack Builder</div><div class="tiny">84 activities · Seven categories · Fully offline</div></div>
+ <div class="hero"><div><div class="eyebrow">A little offline time, reclaimed</div><h1>Trade the scroll<br>for something real.</h1><p>Build a short sequence of enjoyable activities. Do one thing, then the next. Keep your phone out of the way.</p><p class="hero-note">Choose your time and your mood, create a stack, then print or copy it and close this page.</p></div>
+ <div class="illustration" aria-hidden="true"><div class="paper"><span>01 · Read</span>A few pages</div><div class="paper"><span>02 · Solve</span>A small puzzle</div><div class="paper"><span>03 · Write</span>A few lines</div></div></div>
+</div></header>
+<main id="builder" class="wrap">
+<div class="builder">
+<section class="panel controls" aria-labelledby="plan-title"><p class="section-kicker">Step one</p><h2 id="plan-title">Make a little room</h2><p class="intro">Pick what fits today. There is no score and no streak to maintain.</p>
+<form id="options">
+<div class="field"><label for="duration">Time available</label><select id="duration" name="duration"><option value="15">15 minutes · A quick break</option><option value="30" selected>30 minutes · A reset</option><option value="45">45 minutes · Settle in</option><option value="60">60 minutes · A longer session</option></select></div>
+<div class="field"><label for="mood">What would feel good?</label><select id="mood" name="mood"><option value="balanced">A little of everything</option><option value="calm">Something calm</option><option value="curious">Something to think about</option><option value="creative">Something creative</option><option value="energized">A little movement</option><option value="connected">A little connection</option></select></div>
+<div class="field"><label for="supplies">What can you use?</label><select id="supplies" name="supplies"><option value="any">Anything I already have</option><option value="simple">No special supplies · Paper and pencil are fine</option><option value="none">No supplies at all</option></select><p class="helper">Ideas use familiar objects, not purchases or apps.</p></div>
+<button class="primary" type="submit">Generate my brain stack</button>
+</form>
+<p class="privacy"><strong>Privacy:</strong> No accounts, external scripts, tracking, or data transmission by this page. Choices are kept only in this browser tab. A website host may separately retain ordinary access logs.</p>
+</section>
+<section class="panel result" aria-labelledby="result-title"><div class="result-head"><div><p class="section-kicker">Step two</p><h2 id="result-title">Your offline stack</h2><p class="intro" id="stack-intro">Three activities, one at a time.</p></div><span class="total" id="total">30 minutes</span></div>
+<ol class="stack-steps" id="stack" aria-label="Your three activities"></ol>
+<p class="finish">When your time is up, you can stop. Completing every task is optional. Enjoy a real break.</p>
+<div class="button-row no-print"><button class="secondary" id="remix" type="button">New mix</button><button class="secondary" id="copy" type="button">Copy stack</button><button class="secondary" id="print" type="button">Print stack</button></div><p class="status no-print" id="message" aria-live="polite"></p>
+</section>
+</div>
+<section class="what" aria-labelledby="how-title"><p class="section-kicker">How it works</p><h2 id="how-title">Small choices are enough</h2><div class="what-grid"><div class="micro"><strong>Keep a few things ready</strong><p>A pencil, a puzzle, a book, or nothing at all. Use what is nearby.</p></div><div class="micro"><strong>One thing at a time</strong><p>Brain stacking is a sequence, not multitasking. Each activity has a suggested time.</p></div><div class="micro"><strong>Leave the screen behind</strong><p>Copy or print your stack, put your phone aside, and begin.</p></div></div></section>
+<section class="library panel" aria-labelledby="library-title"><div class="library-head"><div><p class="section-kicker">Browse the collection</p><h2 id="library-title">84 offline ideas to try</h2></div><button id="toggle-library" class="secondary library-toggle" type="button" aria-expanded="false" aria-controls="library-content">Explore all activities</button></div><p class="intro">Want to choose for yourself? Explore reading, writing, puzzles, making, noticing, movement, and connection.</p>
+<div id="library-content" class="library-content" hidden><div class="search-controls"><div><label for="search">Search activities</label><input type="search" id="search" placeholder="Try: memory, story, nature, shapes" maxlength="100"></div><div><label for="category">Category</label><select id="category"><option value="all">All seven categories</option><option>Read</option><option>Write</option><option>Solve</option><option>Make</option><option>Notice</option><option>Move</option><option>Connect</option></select></div></div><p id="library-count" class="library-count" role="status"></p><div class="card-grid" id="activity-grid"></div></div>
+</section>
+<section class="sources" aria-label="Background and research"><strong>A note on the idea:</strong> Brain stacking is a social-media trend, not a clinically proven brain-training treatment. Read about the <a href="https://www.thestar.com.my/tech/tech-news/2026/11/12/doomscrolling-try-brain-stacking" target="_blank" rel="noopener noreferrer">trend</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/26361052/" target="_blank" rel="noopener noreferrer">habit research</a>, and a <a href="https://mhealth.jmir.org/2026/1/e56824" target="_blank" rel="noopener noreferrer">2026 study of a multicomponent screen-time intervention</a>.</section>
+</main><footer><div class="wrap">Brain Stack Builder · A free, self-contained activity generator · No accounts or external libraries</div></footer>
+<script>
+"use strict";
+// Every activity can scale to the allotted block of time. Supply codes:
+// none = nothing; simple = paper/pencil or nothing; any = books, puzzles, or household items.
+const activities = [
+  {"c":"Read","t":"The Five-Page Escape","d":"Read a few pages of any book and note one line you would like to remember.","m":"A book","s":"any"},
+  {"c":"Read","t":"Poem Out Loud","d":"Read a poem twice: once silently and once aloud. Notice what changes.","m":"A poem or book","s":"any"},
+  {"c":"Read","t":"A Different Chapter","d":"Open a book you already own to an unfamiliar chapter and read a short passage.","m":"A book","s":"any"},
+  {"c":"Read","t":"Magazine Detour","d":"Choose a print article on something you rarely think about and read it slowly.","m":"A magazine or newspaper","s":"any"},
+  {"c":"Read","t":"Recipe as Story","d":"Read a recipe from start to finish and picture how each step changes the food.","m":"A cookbook or recipe card","s":"any"},
+  {"c":"Read","t":"Old Favorite","d":"Reread a page you loved as a child. Notice the details you missed.","m":"A familiar book","s":"any"},
+  {"c":"Read","t":"Comic Close-Up","d":"Read a page of a comic and pay attention to how pictures help tell the story.","m":"A comic or graphic novel","s":"any"},
+  {"c":"Read","t":"The Bookshop Test","d":"Read the first page of a book you have not opened yet. Decide whether to continue.","m":"An unread book","s":"any"},
+  {"c":"Read","t":"Explore an Atlas","d":"Choose a place at random in a print atlas. Follow the nearby names and features.","m":"A paper atlas or map","s":"any"},
+  {"c":"Read","t":"Read the Margins","d":"Open a book with notes or annotations. Read the notes and the passages beside them.","m":"An annotated book","s":"any"},
+  {"c":"Read","t":"A Short Story Break","d":"Read one brief story, or part of one. Retell the most interesting turn to yourself.","m":"A story collection","s":"any"},
+  {"c":"Read","t":"One New Word","d":"Find a word in a print dictionary, then read nearby entries that catch your eye.","m":"A dictionary","s":"any"},
+  {"c":"Write","t":"Three-Line Journal","d":"Write one line about today, one about a surprise, and one about tomorrow.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"A Letter You Keep","d":"Write a short letter to your future self about what matters this week.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"Five Good Details","d":"List five small, ordinary things you noticed today and why they stayed with you.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"One-Minute Story","d":"Start with “The door was open.” Write a little story without editing it.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"A Memory in Six Sentences","d":"Describe a place you remember using six specific sentences.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"A Tiny Thank-You","d":"Draft a thank-you note to someone who made your day easier. Sending it is optional.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"Question Notebook","d":"Write five questions about something you are curious about. Answers can wait.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"Invent a Character","d":"Give an imaginary person a name, a habit, and one small problem to solve.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"Two Versions","d":"Describe the same rainy day as a mystery and as a comedy.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"A List of Firsts","d":"List memorable first experiences: a class, a trip, a meal, or a friend.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"A Better Ending","d":"Think of a familiar story and write a new final paragraph.","m":"Paper and pencil","s":"simple"},
+  {"c":"Write","t":"The Unsent Post","d":"Write what you were about to post online. Keep it on paper and see how it reads.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Seven-Step Countdown","d":"Count backward from 100 by sevens, taking your time and checking your steps.","m":"Nothing","s":"none"},
+  {"c":"Solve","t":"Word Ladder","d":"Turn COLD into WARM, changing one letter at each step to make real words.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Build a Mini Crossword","d":"Choose six related words and arrange them so some letters cross.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Sudoku Pause","d":"Complete a few cells of a Sudoku puzzle. There is no need to finish.","m":"A Sudoku book","s":"any"},
+  {"c":"Solve","t":"Make an Anagram","d":"Choose a long word and see how many shorter words you can make from its letters.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Riddle Writer","d":"Write a riddle with three clues, starting vague and becoming specific.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Mental Grocery Math","d":"Imagine buying three low-cost items and add their prices without a calculator.","m":"Nothing","s":"none"},
+  {"c":"Solve","t":"Symbol Memory Grid","d":"Draw a three-by-three grid with symbols. Look away, then recreate it from memory.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Predict the Pattern","d":"Invent a number pattern with a rule. Write the next five entries and explain why.","m":"Paper and pencil","s":"simple"},
+  {"c":"Solve","t":"Twenty Questions, Solo","d":"Think of an object. Invent ten yes-or-no questions that would narrow it down.","m":"Nothing","s":"none"},
+  {"c":"Solve","t":"Coin Arrangement","d":"Arrange several coins into a pattern, change one coin, and describe the new rule.","m":"A few coins","s":"any"},
+  {"c":"Solve","t":"Logic Book Break","d":"Try one logic-grid, word-search, or number puzzle for the time available.","m":"A puzzle book","s":"any"},
+  {"c":"Make","t":"Sketch a Tiny Landscape","d":"Draw a landscape using only five lines and three shapes.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Paper Shape Sculpture","d":"Fold a scrap of paper into a standing sculpture. Try a second version.","m":"Scrap paper","s":"simple"},
+  {"c":"Make","t":"Invent a Bookmark","d":"Design a bookmark for a book you want to read. Keep it simple.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Draw Without Lifting","d":"Sketch a household object using one continuous line.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Six-Frame Comic","d":"Create a comic with six little panels about an ordinary mishap.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Geometric Doodle","d":"Draw circles, triangles, and lines, then turn them into a picture.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Patterned Border","d":"Fill the edge of a page with a repeating shape or motif.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Origami Experiment","d":"Fold paper into a simple boat, hat, or invented shape.","m":"Scrap paper","s":"simple"},
+  {"c":"Make","t":"Found-Object Arrangement","d":"Arrange a few nearby objects into a small still life, then change the composition.","m":"Everyday objects","s":"any"},
+  {"c":"Make","t":"Mini Zine","d":"Fold a sheet into a tiny booklet and fill the pages with sketches or ideas.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Design an Imaginary Flag","d":"Choose three symbols for a fictional place and draw its flag.","m":"Paper and pencil","s":"simple"},
+  {"c":"Make","t":"Build a Paper Maze","d":"Draw a little maze with a start, a finish, and at least two wrong turns.","m":"Paper and pencil","s":"simple"},
+  {"c":"Notice","t":"Five Colors","d":"Look around and identify five different shades of one color.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Sound Map","d":"Sit quietly and identify nearby, middle-distance, and distant sounds.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Window Weather Report","d":"Look outside and describe the weather using three precise observations.","m":"A window or safe outdoor view","s":"none"},
+  {"c":"Notice","t":"Light and Shadow","d":"Observe how light falls on one object. Watch for a few changes.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Texture Detective","d":"Look at five surfaces and describe how their textures differ.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"One Minute of Stillness","d":"Sit comfortably and notice the sounds and shapes around you without judging them.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Nature Patterns","d":"Notice repeated lines, spirals, or branching shapes in plants or the sky.","m":"A safe outdoor or window view","s":"none"},
+  {"c":"Notice","t":"Look Up","d":"Study a ceiling, doorway, or roofline you usually ignore. Find three details.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"The Smallest Detail","d":"Choose an ordinary object and identify ten details you had not considered.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Color Story","d":"Pick a color and recall three places you saw it today.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"People-Free Snapshot","d":"Imagine a photograph of your current space. Describe its layout from memory.","m":"Nothing","s":"none"},
+  {"c":"Notice","t":"Before and After","d":"Close your eyes briefly, open them, and notice what seems different in the room.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Chair Stretch Sequence","d":"Move shoulders, hands, and ankles gently in any comfortable range.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Walk a New Route","d":"Take a short, safe walk by a slightly different path, indoors or outside.","m":"A safe space","s":"none"},
+  {"c":"Move","t":"Standing or Seated Shapes","d":"Use your arms to trace a square, a circle, and a triangle in the air.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Slow Step Count","d":"Walk or move at a comfortable pace and count 50 gentle steps or motions.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Balance of Attention","d":"Stand or sit steadily and slowly shift your attention among feet, hands, and breath.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Reach and Release","d":"Reach in comfortable directions, then relax your arms. Repeat gently.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Follow the Room","d":"Move toward three familiar objects, pausing at each to notice a detail.","m":"A safe space","s":"none"},
+  {"c":"Move","t":"Shoulder Reset","d":"Roll your shoulders slowly, pause, and repeat only as comfortable.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Seated Rhythm","d":"Tap a simple rhythm with hands or feet, then invent a variation.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Window Walk","d":"Walk to a window or another part of the room and notice something new.","m":"A safe space","s":"none"},
+  {"c":"Move","t":"Gentle Pattern Steps","d":"Make a repeatable sequence of two or three comfortable movements.","m":"Nothing","s":"none"},
+  {"c":"Move","t":"Stretch and Name","d":"During gentle comfortable movement, name five things that help you feel at home.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"Recall a Shared Laugh","d":"Remember a funny moment with someone you know. Revisit the details.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"A Note of Appreciation","d":"Write a brief thank-you to someone. Decide later whether to give it to them.","m":"Paper and pencil","s":"simple"},
+  {"c":"Connect","t":"Family Story Map","d":"Sketch three people or places connected to a favorite family memory.","m":"Paper and pencil","s":"simple"},
+  {"c":"Connect","t":"Conversation Starter","d":"Invent three questions you would enjoy asking a friend at your next visit.","m":"Paper and pencil","s":"simple"},
+  {"c":"Connect","t":"The Helping Hand","d":"Think of someone who helped you learn a skill and recall what they did.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"Kindness Memory","d":"Recall a small act of kindness you witnessed and why you remember it.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"A Story to Share","d":"Prepare a two-minute story from your life that you might share with someone.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"Two Perspectives","d":"Think of a harmless disagreement and describe how each person might see it.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"A Friend's Favorite","d":"Remember someone's favorite food, hobby, or place and what it says about them.","m":"Nothing","s":"none"},
+  {"c":"Connect","t":"Make a Gratitude Card","d":"Design a simple paper card for someone you appreciate.","m":"Paper and pencil","s":"simple"},
+  {"c":"Connect","t":"Questions for an Elder","d":"Write three questions you would like to ask an older relative or neighbor.","m":"Paper and pencil","s":"simple"},
+  {"c":"Connect","t":"Shared Memory Timeline","d":"Sketch three moments from a friendship or team experience.","m":"Paper and pencil","s":"simple"},
+];
+const categories = ['Read','Write','Solve','Make','Notice','Move','Connect'];
+const moodCategories = {
+ balanced: categories,
+ calm: ['Notice','Read','Make','Write'],
+ curious: ['Solve','Read','Notice','Write'],
+ creative: ['Make','Write','Connect','Read'],
+ energized: ['Move','Make','Solve','Notice'],
+ connected: ['Connect','Write','Read','Notice']
+};
+const portions = {15:[5,5,5],30:[10,10,10],45:[10,15,20],60:[15,20,25]};
+const byId = id => document.getElementById(id);
+let current = [];
+let previousIds = [];
+function shuffle(items) {
+ const list = [...items];
+ for(let i=list.length-1;i>0;i--) {
+  const j=Math.floor(Math.random()*(i+1));
+  [list[i],list[j]]=[list[j],list[i]];
+ }
+ return list;
+}
+function available(item,level) {
+ return level==='any' || item.s==='none' || (level==='simple' && item.s==='simple');
+}
+function chooseStack() {
+ const level=byId('supplies').value;
+ const eligible=activities.filter(a=>available(a,level));
+ const preferred=moodCategories[byId('mood').value] || categories;
+ const enabled = new Set(eligible.map(a=>a.c));
+ const preferredList = shuffle(preferred.filter(c=>enabled.has(c)));
+ const fallbackList = shuffle(categories.filter(c=>enabled.has(c)&&!preferred.includes(c)));
+ const chosenCats = [...preferredList,...fallbackList].slice(0,3);
+ if(chosenCats.length<3){byId('message').textContent='Not enough activities for this combination. Please change the supplies choice.';return;}
+ const picked=[];
+ for (const category of chosenCats) {
+  const pool=eligible.filter(a=>a.c===category);
+  const fresh=pool.filter(a=>!previousIds.includes(activities.indexOf(a)));
+  const from=shuffle(fresh.length?fresh:pool)[0];
+  picked.push(from);
+ }
+ current=picked;
+ previousIds=picked.map(a=>activities.indexOf(a));
+ renderStack();
+ const minutes=Number(byId('duration').value);
+ byId('message').textContent=`Generated three activities totaling ${minutes} minutes.`;
+}
+function node(tag,cssClass,content){
+ const el=document.createElement(tag);
+ if(cssClass)el.className=cssClass;
+ if(content!==undefined)el.textContent=content;
+ return el;
+}
+function renderStack() {
+ const time=Number(byId('duration').value);
+ const list=byId('stack');
+ list.replaceChildren();
+ current.forEach((a,i)=>{
+  const li=node('li');
+  const number=node('div','step-num',String(i+1));
+  number.setAttribute('aria-hidden','true');
+  const body=node('div');
+  body.append(node('div','step-meta',`${a.c} · ${portions[time][i]} minutes`),node('h3','',a.t),node('p','',a.d),node('p','materials',`What you need: ${a.m.toLowerCase()}`));
+  li.append(number,body);
+  list.appendChild(li);
+ });
+ byId('total').textContent=`${time} minutes`;
+ byId('stack-intro').textContent=`Three activities. ${time} minutes. One thing at a time.`;
+}
+function stackText() {
+ const time=Number(byId('duration').value);
+ return [
+  `MY BRAIN STACK · ${time} MINUTES`,
+  'Put your phone aside. Do one activity, then the next.',
+  ...current.flatMap((a,i)=>[
+   '',`${i+1}. ${a.t.toUpperCase()} (${portions[time][i]} min · ${a.c})`,
+   a.d,`What you need: ${a.m}`
+  ]),
+  '', 'A short session is enough. Stop whenever you need to.',
+  'Brain Stack Builder · 84 offline activities'
+ ].join('\n');
+}
+async function copyStack(){
+ const content=stackText();
+ try{
+  if(!navigator.clipboard?.writeText)throw new Error('No clipboard access');
+  await navigator.clipboard.writeText(content);
+  byId('message').textContent='Stack copied. You can now close this page.';
+ }catch(err){
+  const area=document.createElement('textarea');
+  area.value=content;area.setAttribute('aria-label','Stack text to copy');
+  area.style.position='fixed';area.style.left='-200vw';
+  document.body.appendChild(area);area.select();
+  let success=false;
+  try{success=document.execCommand('copy');}catch(e){}
+  area.remove();
+  byId('message').textContent=success?'Stack copied. You can now close this page.':'Copy unavailable here. Use Print stack instead.';
+ }
+}
+function renderLibrary(){
+ const search=byId('search').value.trim().toLocaleLowerCase();
+ const category=byId('category').value;
+ const matches=activities.filter(a=>
+  (category==='all'||a.c===category) &&
+  [a.t,a.d,a.m,a.c].some(value=>value.toLocaleLowerCase().includes(search))
+ );
+ const grid=byId('activity-grid');grid.replaceChildren();
+ const fragment=document.createDocumentFragment();
+ matches.forEach(a=>{
+  const article=node('article','activity');
+  article.append(node('div','tag',a.c),node('h3','',a.t),node('p','',a.d),node('p','materials',`What you need: ${a.m.toLowerCase()}`));
+  fragment.appendChild(article);
+ });
+ if(!matches.length)fragment.appendChild(node('p','empty','No activities match. Try another search or category.'));
+ grid.appendChild(fragment);
+ byId('library-count').textContent=`Showing ${matches.length} of ${activities.length} activities`;
+}
+byId('options').addEventListener('submit',e=>{e.preventDefault();chooseStack();});
+byId('remix').addEventListener('click',chooseStack);
+byId('copy').addEventListener('click',copyStack);
+byId('print').addEventListener('click',()=>window.print());
+byId('toggle-library').addEventListener('click',()=>{
+ const content=byId('library-content');
+ const opened=content.hidden;
+ content.hidden=!opened;
+ byId('toggle-library').setAttribute('aria-expanded',String(opened));
+ byId('toggle-library').textContent=opened?'Hide activities':'Explore all activities';
+ if(opened){renderLibrary();byId('search').focus();}
+});
+byId('search').addEventListener('input',renderLibrary);
+byId('category').addEventListener('change',renderLibrary);
+byId('duration').addEventListener('change',chooseStack);
+byId('mood').addEventListener('change',chooseStack);
+byId('supplies').addEventListener('change',chooseStack);
+chooseStack();
+</script>
+</body>
+</html>
