@@ -68,7 +68,7 @@ function displayGroup(project) {
   const href = primaryHref(project).toLowerCase();
   const haystack = [section, category, title, href].join(' ');
 
-  if (haystack.includes('libvibes') || href.includes('/vcl/') || href.includes('/vcll/')) return groups[4][0];
+  if (href.includes('mguhlin.github.io/craft/') || section.includes('craft for school libraries')) return groups[4][0];
   if (haystack.includes('dashboard') || haystack.includes('data') || haystack.includes('visual') || haystack.includes('rubric') || haystack.includes('assessment system') || haystack.includes('scoring') || haystack.includes('evaluation') || haystack.includes('chart') || haystack.includes('graph')) return groups[3][0];
   if (haystack.includes('classroom') || haystack.includes('interactive') || haystack.includes('breakout') || haystack.includes('game') || haystack.includes('puzzle') || haystack.includes('spinner') || haystack.includes('dice') || haystack.includes('bingo') || haystack.includes('wheel') || haystack.includes('word search') || haystack.includes('activity') || haystack.includes('flashcards')) return groups[2][0];
   if (haystack.includes('professional') || haystack.includes('coaching') || haystack.includes('coach') || haystack.includes('course') || haystack.includes('reflection') || haystack.includes('strategy') || haystack.includes('visible learning') || haystack.includes('instructional')) return groups[1][0];

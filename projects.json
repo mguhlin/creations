@@ -121,10 +121,10 @@
       "btnColor": "#E6EBF1",
       "btnHoverBg": "#2F5F8F",
       "btnHoverColor": "#fff",
-      "description": "The consolidated Prompt Library now contains prompt engineering cards, custom instructions and mega prompts, AI Essentials prompts, LibVibes library prompts, K-12 image prompts, data display pattern prompts, glossary references, and the Prompt Architect tool in one searchable hub.",
+      "description": "The consolidated Prompt Library now contains prompt engineering cards, custom instructions and mega prompts, AI Essentials prompts, CRAFT library prompts, K-12 image prompts, data display pattern prompts, glossary references, and the Prompt Architect tool in one searchable hub.",
       "features": [
         "Custom Instructions",
-        "LibVibes Prompts",
+        "CRAFT Prompts",
         "AI Essentials Prompts",
         "K-12 Image Prompts",
         "Data Display Patterns",
@@ -2434,556 +2434,480 @@
     },
     {
       "num": "104",
-      "id": "tcea-vcl",
-      "section": "TCEA Resources",
-      "category": "TCEA Resource",
-      "title": "Vibe Coding Projects for Librarians",
-      "subtitle": "Resource hub for vibe-coding library projects and interactive librarian tools.",
-      "stat": "TCEA",
-      "statLabel": "Resource",
-      "description": "Resource hub for vibe-coding library projects and interactive librarian tools.",
+      "id": "craft-workshop",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Vibe Your Way to Free",
+      "subtitle": "A CRAFT workshop for school librarians with 19 working examples, prompts, and a project planner.",
+      "stat": "Workshop",
+      "statLabel": "CRAFT",
+      "description": "A CRAFT workshop for school librarians with 19 working examples, prompts, and a project planner. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "TCEA Resource",
-        "TCEA Resources"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Workshop"
       ],
       "links": [
         {
-          "label": "Open Vibe Coding Projects for Librarians →",
-          "href": "tcea/vcl/index.html",
+          "label": "Open Vibe Your Way to Free →",
+          "href": "https://mguhlin.github.io/craft/",
           "primary": true
         }
       ]
     },
     {
       "num": "105",
-      "id": "tcea-vcl-libvibes-book-of-the-week-carousel",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Book of the Week Spotlight Carousel · LibVibes",
-      "subtitle": "Book of the Week Spotlight Carousel · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Book of the Week Spotlight Carousel · LibVibes is a TCEA resource available at tcea/vcl/libvibes/book-of-the-week-carousel/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-book-of-the-week-carousel",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Book of the week",
+      "subtitle": "Spotlight books that readers might overlook.",
+      "stat": "Promotion",
+      "statLabel": "CRAFT",
+      "description": "Spotlight books that readers might overlook. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Book",
-        "Of",
-        "The",
-        "Week",
-        "Carousel",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Promotion"
       ],
       "links": [
         {
-          "label": "Open Book of the Week Spotlight Carousel · LibVibes →",
-          "href": "tcea/vcl/libvibes/book-of-the-week-carousel/index.html",
+          "label": "Open Book of the week →",
+          "href": "https://mguhlin.github.io/craft/tools/book-of-the-week-carousel/",
           "primary": true
         }
       ]
     },
     {
       "num": "106",
-      "id": "tcea-vcl-libvibes-book-spine-poetry",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Book Spine Poetry Maker · LibVibes",
-      "subtitle": "Book Spine Poetry Maker · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Book Spine Poetry Maker · LibVibes is a TCEA resource available at tcea/vcl/libvibes/book-spine-poetry/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-book-spine-poetry",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Book Spine Poetry Maker",
+      "subtitle": "Help fifth graders hear how line order changes a poem.",
+      "stat": "Creative literacy",
+      "statLabel": "CRAFT",
+      "description": "Help fifth graders hear how line order changes a poem. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Book",
-        "Spine",
-        "Poetry",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Creative literacy"
       ],
       "links": [
         {
-          "label": "Open Book Spine Poetry Maker · LibVibes →",
-          "href": "tcea/vcl/libvibes/book-spine-poetry/index.html",
+          "label": "Open Book Spine Poetry Maker →",
+          "href": "https://mguhlin.github.io/craft/tools/book-spine-poetry/",
           "primary": true
         }
       ]
     },
     {
       "num": "107",
-      "id": "tcea-vcl-libvibes-boolean-search-trainer",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Boolean Search Trainer · LibVibes",
-      "subtitle": "Boolean Search Trainer · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Boolean Search Trainer · LibVibes is a TCEA resource available at tcea/vcl/libvibes/boolean-search-trainer/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-boolean-search-trainer",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Boolean search trainer",
+      "subtitle": "Help researchers see how search operators affect results.",
+      "stat": "Research skills",
+      "statLabel": "CRAFT",
+      "description": "Help researchers see how search operators affect results. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Boolean",
-        "Search",
-        "Trainer",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Research skills"
       ],
       "links": [
         {
-          "label": "Open Boolean Search Trainer · LibVibes →",
-          "href": "tcea/vcl/libvibes/boolean-search-trainer/index.html",
+          "label": "Open Boolean search trainer →",
+          "href": "https://mguhlin.github.io/craft/tools/boolean-search-trainer/",
           "primary": true
         }
       ]
     },
     {
       "num": "108",
-      "id": "tcea-vcl-libvibes-call-number-shelving-game",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Call Number Shelving Game · LibVibes",
-      "subtitle": "Call Number Shelving Game · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Call Number Shelving Game · LibVibes is a TCEA resource available at tcea/vcl/libvibes/call-number-shelving-game/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-call-number-shelving-game",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Call number shelving",
+      "subtitle": "Help aides practice putting books in shelf order.",
+      "stat": "Library skill",
+      "statLabel": "CRAFT",
+      "description": "Help aides practice putting books in shelf order. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Call",
-        "Number",
-        "Shelving",
-        "Game",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Library skill"
       ],
       "links": [
         {
-          "label": "Open Call Number Shelving Game · LibVibes →",
-          "href": "tcea/vcl/libvibes/call-number-shelving-game/index.html",
+          "label": "Open Call number shelving →",
+          "href": "https://mguhlin.github.io/craft/tools/call-number-shelving-game/",
           "primary": true
         }
       ]
     },
     {
       "num": "109",
-      "id": "tcea-vcl-libvibes-catalog-lookup",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "\"Is It On the Shelf?\" Catalog Lookup · LibVibes",
-      "subtitle": "\"Is It On the Shelf?\" Catalog Lookup · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "\"Is It On the Shelf?\" Catalog Lookup · LibVibes is a TCEA resource available at tcea/vcl/libvibes/catalog-lookup/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-catalog-lookup",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Catalog lookup",
+      "subtitle": "Help a reader locate an item by title or author.",
+      "stat": "Operations",
+      "statLabel": "CRAFT",
+      "description": "Help a reader locate an item by title or author. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Catalog",
-        "Lookup",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Operations"
       ],
       "links": [
         {
-          "label": "Open \"Is It On the Shelf?\" Catalog Lookup · LibVibes →",
-          "href": "tcea/vcl/libvibes/catalog-lookup/index.html",
+          "label": "Open Catalog lookup →",
+          "href": "https://mguhlin.github.io/craft/tools/catalog-lookup/",
           "primary": true
         }
       ]
     },
     {
       "num": "110",
-      "id": "tcea-vcl-libvibes-citation-quick-helper",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Citation Quick-Helper (MLA & APA) · LibVibes",
-      "subtitle": "Citation Quick-Helper (MLA & APA) · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Citation Quick-Helper (MLA & APA) · LibVibes is a TCEA resource available at tcea/vcl/libvibes/citation-quick-helper/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-citation-quick-helper",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Citation helper",
+      "subtitle": "Help writers find missing citation details.",
+      "stat": "Info literacy",
+      "statLabel": "CRAFT",
+      "description": "Help writers find missing citation details. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Citation",
-        "Quick",
-        "Helper",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Info literacy"
       ],
       "links": [
         {
-          "label": "Open Citation Quick-Helper (MLA & APA) · LibVibes →",
-          "href": "tcea/vcl/libvibes/citation-quick-helper/index.html",
+          "label": "Open Citation helper →",
+          "href": "https://mguhlin.github.io/craft/tools/citation-quick-helper/",
           "primary": true
         }
       ]
     },
     {
       "num": "111",
-      "id": "tcea-vcl-libvibes-collection-diversity-dashboard",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Collection Diversity Snapshot Dashboard · LibVibes",
-      "subtitle": "Collection Diversity Snapshot Dashboard · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Collection Diversity Snapshot Dashboard · LibVibes is a TCEA resource available at tcea/vcl/libvibes/collection-diversity-dashboard/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-collection-diversity-dashboard",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Collection snapshot",
+      "subtitle": "Help staff decide which collection area to examine.",
+      "stat": "Operations",
+      "statLabel": "CRAFT",
+      "description": "Help staff decide which collection area to examine. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Collection",
-        "Diversity",
-        "Dashboard",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Operations"
       ],
       "links": [
         {
-          "label": "Open Collection Diversity Snapshot Dashboard · LibVibes →",
-          "href": "tcea/vcl/libvibes/collection-diversity-dashboard/index.html",
+          "label": "Open Collection snapshot →",
+          "href": "https://mguhlin.github.io/craft/tools/collection-diversity-dashboard/",
           "primary": true
         }
       ]
     },
     {
       "num": "112",
-      "id": "tcea-vcl-libvibes-dewey-explorer-wheel",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Dewey Decimal Explorer Wheel · LibVibes",
-      "subtitle": "Dewey Decimal Explorer Wheel · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Dewey Decimal Explorer Wheel · LibVibes is a TCEA resource available at tcea/vcl/libvibes/dewey-explorer-wheel/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-dewey-explorer-wheel",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Dewey explorer",
+      "subtitle": "Help readers locate a nonfiction topic.",
+      "stat": "Library skill",
+      "statLabel": "CRAFT",
+      "description": "Help readers locate a nonfiction topic. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Dewey",
-        "Explorer",
-        "Wheel",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Library skill"
       ],
       "links": [
         {
-          "label": "Open Dewey Decimal Explorer Wheel · LibVibes →",
-          "href": "tcea/vcl/libvibes/dewey-explorer-wheel/index.html",
+          "label": "Open Dewey explorer →",
+          "href": "https://mguhlin.github.io/craft/tools/dewey-explorer-wheel/",
           "primary": true
         }
       ]
     },
     {
       "num": "113",
-      "id": "tcea-vcl-libvibes-digital-citizenship-detective",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Post or Pass? — Digital Citizenship Game · LibVibes",
-      "subtitle": "Post or Pass? — Digital Citizenship Game · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Post or Pass? — Digital Citizenship Game · LibVibes is a TCEA resource available at tcea/vcl/libvibes/digital-citizenship-detective/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-digital-citizenship-detective",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Post or pass?",
+      "subtitle": "Help students think before sharing something online.",
+      "stat": "Digital citizenship",
+      "statLabel": "CRAFT",
+      "description": "Help students think before sharing something online. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Digital",
-        "Citizenship",
-        "Detective",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Digital citizenship"
       ],
       "links": [
         {
-          "label": "Open Post or Pass? — Digital Citizenship Game · LibVibes →",
-          "href": "tcea/vcl/libvibes/digital-citizenship-detective/index.html",
+          "label": "Open Post or pass? →",
+          "href": "https://mguhlin.github.io/craft/tools/digital-citizenship-detective/",
           "primary": true
         }
       ]
     },
     {
       "num": "114",
-      "id": "tcea-vcl-libvibes-event-countdown-banner",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Library Event Countdown Banner · LibVibes",
-      "subtitle": "Library Event Countdown Banner · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Library Event Countdown Banner · LibVibes is a TCEA resource available at tcea/vcl/libvibes/event-countdown-banner/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-event-countdown-banner",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Event countdown",
+      "subtitle": "Help visitors see how soon an event starts.",
+      "stat": "Promotion",
+      "statLabel": "CRAFT",
+      "description": "Help visitors see how soon an event starts. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Event",
-        "Countdown",
-        "Banner",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Promotion"
       ],
       "links": [
         {
-          "label": "Open Library Event Countdown Banner · LibVibes →",
-          "href": "tcea/vcl/libvibes/event-countdown-banner/index.html",
+          "label": "Open Event countdown →",
+          "href": "https://mguhlin.github.io/craft/tools/event-countdown-banner/",
           "primary": true
         }
       ]
     },
     {
       "num": "115",
-      "id": "tcea-vcl-libvibes-genre-quiz",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "\"Find Your Next Read\" Genre Quiz · LibVibes",
-      "subtitle": "\"Find Your Next Read\" Genre Quiz · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "\"Find Your Next Read\" Genre Quiz · LibVibes is a TCEA resource available at tcea/vcl/libvibes/genre-quiz/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-genre-quiz",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Find your next read",
+      "subtitle": "Help a reader pick a genre to explore.",
+      "stat": "Reader advisory",
+      "statLabel": "CRAFT",
+      "description": "Help a reader pick a genre to explore. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Genre",
-        "Quiz",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Reader advisory"
       ],
       "links": [
         {
-          "label": "Open \"Find Your Next Read\" Genre Quiz · LibVibes →",
-          "href": "tcea/vcl/libvibes/genre-quiz/index.html",
+          "label": "Open Find your next read →",
+          "href": "https://mguhlin.github.io/craft/tools/genre-quiz/",
           "primary": true
         }
       ]
     },
     {
       "num": "116",
-      "id": "tcea-vcl-libvibes-library-floor-map",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Interactive Library Floor Map · LibVibes",
-      "subtitle": "Interactive Library Floor Map · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Interactive Library Floor Map · LibVibes is a TCEA resource available at tcea/vcl/libvibes/library-floor-map/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-library-floor-map",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Interactive library map",
+      "subtitle": "Help new visitors find a library space.",
+      "stat": "Operations",
+      "statLabel": "CRAFT",
+      "description": "Help new visitors find a library space. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Library",
-        "Floor",
-        "Map",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Operations"
       ],
       "links": [
         {
-          "label": "Open Interactive Library Floor Map · LibVibes →",
-          "href": "tcea/vcl/libvibes/library-floor-map/index.html",
+          "label": "Open Interactive library map →",
+          "href": "https://mguhlin.github.io/craft/tools/library-floor-map/",
           "primary": true
         }
       ]
     },
     {
       "num": "117",
-      "id": "tcea-vcl-libvibes-library-hours-card",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Library Welcome & Hours Card · LibVibes",
-      "subtitle": "Library Welcome & Hours Card · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Library Welcome & Hours Card · LibVibes is a TCEA resource available at tcea/vcl/libvibes/library-hours-card/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-library-hours-card",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Library hours",
+      "subtitle": "Help families tell when the library opens.",
+      "stat": "Operations",
+      "statLabel": "CRAFT",
+      "description": "Help families tell when the library opens. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Library",
-        "Hours",
-        "Card",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Operations"
       ],
       "links": [
         {
-          "label": "Open Library Welcome & Hours Card · LibVibes →",
-          "href": "tcea/vcl/libvibes/library-hours-card/index.html",
+          "label": "Open Library hours →",
+          "href": "https://mguhlin.github.io/craft/tools/library-hours-card/",
           "primary": true
         }
       ]
     },
     {
       "num": "118",
-      "id": "tcea-vcl-libvibes-mock-award-voting",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Mock Caldecott / Newbery Award Voting Station · LibVibes",
-      "subtitle": "Mock Caldecott / Newbery Award Voting Station · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Mock Caldecott / Newbery Award Voting Station · LibVibes is a TCEA resource available at tcea/vcl/libvibes/mock-award-voting/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-mock-award-voting",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Mock book award",
+      "subtitle": "Help a reading group discuss its choices.",
+      "stat": "Library event",
+      "statLabel": "CRAFT",
+      "description": "Help a reading group discuss its choices. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Mock",
-        "Award",
-        "Voting",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Library event"
       ],
       "links": [
         {
-          "label": "Open Mock Caldecott / Newbery Award Voting Station · LibVibes →",
-          "href": "tcea/vcl/libvibes/mock-award-voting/index.html",
+          "label": "Open Mock book award →",
+          "href": "https://mguhlin.github.io/craft/tools/mock-award-voting/",
           "primary": true
         }
       ]
     },
     {
       "num": "119",
-      "id": "tcea-vcl-libvibes-primary-secondary-sorter",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Primary vs. Secondary Source Sorter · LibVibes",
-      "subtitle": "Primary vs. Secondary Source Sorter · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Primary vs. Secondary Source Sorter · LibVibes is a TCEA resource available at tcea/vcl/libvibes/primary-secondary-sorter/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-primary-secondary-sorter",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Primary or secondary source?",
+      "subtitle": "Help students classify a source in context.",
+      "stat": "Info literacy",
+      "statLabel": "CRAFT",
+      "description": "Help students classify a source in context. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Primary",
-        "Secondary",
-        "Sorter",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Info literacy"
       ],
       "links": [
         {
-          "label": "Open Primary vs. Secondary Source Sorter · LibVibes →",
-          "href": "tcea/vcl/libvibes/primary-secondary-sorter/index.html",
+          "label": "Open Primary or secondary source? →",
+          "href": "https://mguhlin.github.io/craft/tools/primary-secondary-sorter/",
           "primary": true
         }
       ]
     },
     {
       "num": "120",
-      "id": "tcea-vcl-libvibes-reading-bingo-generator",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Reading Bingo Board Generator · LibVibes",
-      "subtitle": "Reading Bingo Board Generator · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Reading Bingo Board Generator · LibVibes is a TCEA resource available at tcea/vcl/libvibes/reading-bingo-generator/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-reading-bingo-generator",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Reading bingo",
+      "subtitle": "Give readers a range of ways to enjoy books.",
+      "stat": "Engagement",
+      "statLabel": "CRAFT",
+      "description": "Give readers a range of ways to enjoy books. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Reading",
-        "Bingo",
-        "Generator",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Engagement"
       ],
       "links": [
         {
-          "label": "Open Reading Bingo Board Generator · LibVibes →",
-          "href": "tcea/vcl/libvibes/reading-bingo-generator/index.html",
+          "label": "Open Reading bingo →",
+          "href": "https://mguhlin.github.io/craft/tools/reading-bingo-generator/",
           "primary": true
         }
       ]
     },
     {
       "num": "121",
-      "id": "tcea-vcl-libvibes-reading-challenge-tracker",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Reading Challenge Tracker · LibVibes",
-      "subtitle": "Reading Challenge Tracker · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Reading Challenge Tracker · LibVibes is a TCEA resource available at tcea/vcl/libvibes/reading-challenge-tracker/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-reading-challenge-tracker",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Reading challenge tracker",
+      "subtitle": "Help a reader see progress toward a reading goal.",
+      "stat": "Engagement",
+      "statLabel": "CRAFT",
+      "description": "Help a reader see progress toward a reading goal. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Reading",
-        "Challenge",
-        "Tracker",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Engagement"
       ],
       "links": [
         {
-          "label": "Open Reading Challenge Tracker · LibVibes →",
-          "href": "tcea/vcl/libvibes/reading-challenge-tracker/index.html",
+          "label": "Open Reading challenge tracker →",
+          "href": "https://mguhlin.github.io/craft/tools/reading-challenge-tracker/",
           "primary": true
         }
       ]
     },
     {
       "num": "122",
-      "id": "tcea-vcl-libvibes-signup-board",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Makerspace / Study Room Sign-Up Board · LibVibes",
-      "subtitle": "Makerspace / Study Room Sign-Up Board · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Makerspace / Study Room Sign-Up Board · LibVibes is a TCEA resource available at tcea/vcl/libvibes/signup-board/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-signup-board",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Makerspace sign-up",
+      "subtitle": "Help staff plan fair access to a shared space.",
+      "stat": "Operations",
+      "statLabel": "CRAFT",
+      "description": "Help staff plan fair access to a shared space. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Signup",
-        "Board",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Operations"
       ],
       "links": [
         {
-          "label": "Open Makerspace / Study Room Sign-Up Board · LibVibes →",
-          "href": "tcea/vcl/libvibes/signup-board/index.html",
+          "label": "Open Makerspace sign-up →",
+          "href": "https://mguhlin.github.io/craft/tools/signup-board/",
           "primary": true
         }
       ]
     },
     {
       "num": "123",
-      "id": "tcea-vcl-libvibes-source-evaluation-lab",
-      "section": "TCEA LibVibes",
-      "category": "LibVibes Tool",
-      "title": "Source Evaluation Lab (CRAAP Test) · LibVibes",
-      "subtitle": "Source Evaluation Lab (CRAAP Test) · LibVibes LibVibes classroom/library tool",
-      "stat": "Tool",
-      "statLabel": "LibVibes",
-      "description": "Source Evaluation Lab (CRAAP Test) · LibVibes is a TCEA resource available at tcea/vcl/libvibes/source-evaluation-lab/index.html. Added to the creations index so it can be found through search and section navigation.",
+      "id": "craft-source-evaluation-lab",
+      "section": "CRAFT for school libraries",
+      "category": "Library and research tools",
+      "title": "Source evaluation lab",
+      "subtitle": "Help researchers explain why a source fits their question.",
+      "stat": "Info literacy",
+      "statLabel": "CRAFT",
+      "description": "Help researchers explain why a source fits their question. Try the example and adapt its CRAFT plan for your library.",
       "features": [
-        "TCEA",
-        "VCL",
-        "Libvibes",
-        "Source",
-        "Evaluation",
-        "Lab",
-        "LibVibes Tool",
-        "TCEA LibVibes"
+        "Nepantla Innovation",
+        "CRAFT",
+        "School librarians",
+        "Info literacy"
       ],
       "links": [
         {
-          "label": "Open Source Evaluation Lab (CRAAP Test) · LibVibes →",
-          "href": "tcea/vcl/libvibes/source-evaluation-lab/index.html",
+          "label": "Open Source evaluation lab →",
+          "href": "https://mguhlin.github.io/craft/tools/source-evaluation-lab/",
           "primary": true
         }
       ]

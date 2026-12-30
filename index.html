@@ -620,9 +620,9 @@ h1 {
       <strong>TCEA Tools</strong>
       <span>Classroom utilities, randomizers, templates, and generators</span>
     </a>
-    <a class="featured-route" href="tcea/vcl/">
-      <strong>LibVibes</strong>
-      <span>Library and research prompt-first resources</span>
+    <a class="featured-route" href="https://mguhlin.github.io/craft/">
+      <strong>CRAFT for librarians</strong>
+      <span>Try 19 tools and adapt their prompts</span>
     </a>
     <a class="featured-route" href="https://mguhlin.github.io/drawsplat/index.html" target="_blank" rel="noopener">
       <strong>DrawSplat</strong>
@@ -965,7 +965,7 @@ function displayGroupFor(project) {
   const href = ((project.links || [])[0] || {}).href || '';
   const haystack = [section, category, title, href.toLowerCase()].join(' ');
 
-  if (haystack.includes('libvibes') || href.includes('/vcl/') || href.includes('/vcll/')) {
+  if (href.includes('mguhlin.github.io/craft/') || section.includes('craft for school libraries')) {
     return 'Library & Research Tools';
   }
 
